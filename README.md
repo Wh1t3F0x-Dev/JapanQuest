@@ -29,7 +29,7 @@ JapanQuest es una herramienta de aprendizaje gamificada que ayuda a los estudian
 - **Control de versiones**: Git
 
 ## 📁 Estructura del Proyecto
-
+```
 Japanese Game/
 ├── Assets/
 │   ├── Scripts/
@@ -47,6 +47,8 @@ Japanese Game/
 │   └── UI/
 ├── ProjectSettings/
 └── README.md
+```
+
 
 ## 🎯 Componentes Principales
 
