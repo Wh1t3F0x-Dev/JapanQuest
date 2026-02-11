@@ -67,7 +67,7 @@ Sistema de teoría que presenta información educativa sobre los silabarios japo
 
 1. **Clona el repositorio:**
 
-'git clone https://github.com/Wh1t3F0x-Dev/JapanQuest.git'
+`git clone https://github.com/Wh1t3F0x-Dev/JapanQuest.git`
 
 2. **Abre con Unity:**
    - Versión recomendada: Unity 2021 LTS o superior
